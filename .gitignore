@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+models/*.h5
+data/*.npy
+.env
